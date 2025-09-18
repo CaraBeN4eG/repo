@@ -1,0 +1,133 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.1.2 Chrome/138.0.7204.243 Electron/37.4.0 Safari/537.36" version="28.1.2">
+  <diagram name="Сторінка-1" id="qogSItlw-yGBNKAT3qZr">
+    <mxGraphModel dx="515" dy="464" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="lXsdjBlDCHGxz_wP-Brg-4" value="main" style="html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="lXsdjBlDCHGxz_wP-Brg-8" value="&lt;pre&gt;ExpressionBuilder&lt;/pre&gt;" style="html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="840" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-1" value="&lt;div&gt;Start_Panel&lt;/div&gt;" style="html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="280" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-2" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="55" y="40" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-5" value="&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;font style=&quot;color: rgb(78, 201, 176);&quot;&gt;FormulaContext &lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;formula&lt;/font&gt;;&lt;/div&gt;&lt;div&gt;&amp;nbsp; &amp;nbsp; &lt;font style=&quot;color: light-dark(rgb(237, 237, 237), rgb(220, 220, 170));&quot;&gt;Start_Panel&lt;/font&gt;(&lt;font style=&quot;color: light-dark(rgb(156, 220, 254), rgb(156, 220, 254));&quot;&gt;formula&lt;/font&gt;);&lt;/div&gt;" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" target="dITTy7Lv1c6lgwprIsRP-7" edge="1" source="dITTy7Lv1c6lgwprIsRP-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="80" as="sourcePoint" />
+            <mxPoint x="150" y="79.58" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-7" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="330" y="80" width="10" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-11" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="dITTy7Lv1c6lgwprIsRP-7" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="334.77" y="70" as="sourcePoint" />
+            <mxPoint x="334.77" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-13" value="formula.builder.&lt;font style=&quot;color: light-dark(rgb(54, 54, 11), rgb(220, 220, 170));&quot;&gt;toString&lt;/font&gt;();" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="160" as="sourcePoint" />
+            <mxPoint x="520" y="160" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-14" value="&lt;font style=&quot;color: light-dark(rgb(121, 72, 120), rgb(216, 160, 215));&quot;&gt;for&lt;/font&gt; (&lt;font style=&quot;color: light-dark(rgb(6, 112, 90), rgb(78, 201, 176));&quot;&gt;size_t &lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;i &lt;/font&gt;= &lt;font style=&quot;color: light-dark(rgb(54, 54, 11), rgb(220, 220, 170));&quot;&gt;0&lt;/font&gt;; &lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;i &lt;/font&gt;&amp;lt; tree.&lt;font style=&quot;color: light-dark(rgb(54, 54, 11), rgb(220, 220, 170));&quot;&gt;size()&lt;/font&gt;; ++&lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;i&lt;/font&gt;)&lt;br&gt;tree[&lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;i&lt;/font&gt;]-&amp;gt;&lt;font style=&quot;color: light-dark(rgb(54, 54, 11), rgb(220, 220, 170));&quot;&gt;toString&lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;()&lt;/font&gt;" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="800" y="195" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-15" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="dITTy7Lv1c6lgwprIsRP-25" target="lXsdjBlDCHGxz_wP-Brg-8" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="900" y="120" as="sourcePoint" />
+            <mxPoint x="900" y="80" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-17" value="&lt;div&gt;=====&amp;nbsp; &amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;-----&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;-----&lt;/div&gt;&lt;div&gt;|&amp;nbsp; &amp;nbsp;+ &lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&amp;nbsp;|&amp;nbsp; &amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;| *&amp;nbsp; |&amp;nbsp; &amp;nbsp; &amp;nbsp; |&amp;nbsp; ^ |&lt;/div&gt;&lt;div&gt;=====&amp;nbsp; &amp;nbsp;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;-----&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;-----&lt;/div&gt;" style="html=1;whiteSpace=wrap;align=left;" parent="1" vertex="1">
+          <mxGeometry x="275" y="280" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-23" value="&lt;font style=&quot;color: light-dark(rgb(121, 72, 124), rgb(216, 160, 220));&quot;&gt;return&lt;/font&gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;" parent="1" source="dITTy7Lv1c6lgwprIsRP-14" target="dITTy7Lv1c6lgwprIsRP-7" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="340" y="195" as="targetPoint" />
+            <mxPoint x="460" y="230" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-25" value="&lt;span style=&quot;white-space-collapse: collapse;&quot;&gt;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&#x9;&lt;/span&gt;&lt;font style=&quot;color: light-dark(rgb(6, 112, 90), rgb(78, 201, 176));&quot;&gt;vector&lt;/font&gt;&amp;lt;&lt;font style=&quot;color: light-dark(rgb(6, 112, 90), rgb(78, 201, 176));&quot;&gt;Expression&lt;/font&gt;*&amp;gt; tree;&lt;span style=&quot;white-space-collapse: preserve;&quot;&gt;&#x9;&lt;/span&gt;&lt;/span&gt;" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="800" y="155" width="200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-28" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="330" y="320" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-30" value="&lt;pre&gt;Expression_interface&lt;/pre&gt;" style="html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1120" width="160" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-32" value="" style="endArrow=none;dashed=1;html=1;rounded=0;fontSize=12;startSize=8;endSize=8;curved=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="dITTy7Lv1c6lgwprIsRP-34" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1199" y="320" as="sourcePoint" />
+            <mxPoint x="1199.4099999999999" y="40" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-33" value="&lt;font style=&quot;color: light-dark(rgb(196, 196, 159), rgb(220, 220, 170));&quot;&gt;Expression_interface&lt;/font&gt;(&amp;amp;&lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;choise&lt;/font&gt;, &lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;content&lt;/font&gt;, &lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;formula&lt;/font&gt;)" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" target="dITTy7Lv1c6lgwprIsRP-34" edge="1">
+          <mxGeometry x="0.0009" relative="1" as="geometry">
+            <mxPoint x="340" y="360" as="sourcePoint" />
+            <mxPoint x="920" y="360" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-34" value="&lt;font style=&quot;color: light-dark(rgb(6, 112, 90), rgb(78, 201, 176));&quot;&gt;Expression&lt;/font&gt;* &lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;left &lt;/font&gt;= &lt;font style=&quot;color: light-dark(rgb(54, 54, 11), rgb(220, 220, 170));&quot;&gt;parseInput&lt;/font&gt;(&lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;leftStr&lt;/font&gt;, content, formula);&lt;br&gt;&lt;font style=&quot;color: light-dark(rgb(6, 112, 90), rgb(78, 201, 176));&quot;&gt;Expression&lt;/font&gt;* &lt;font style=&quot;color: light-dark(rgb(12, 67, 96), rgb(156, 220, 254));&quot;&gt;right &lt;/font&gt;= &lt;font style=&quot;color: light-dark(rgb(54, 54, 11), rgb(220, 220, 170));&quot;&gt;parseInput&lt;/font&gt;(&lt;font style=&quot;color: rgb(156, 220, 254);&quot;&gt;rightStr&lt;/font&gt;, content, formula);" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="1050" y="360" width="320" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dITTy7Lv1c6lgwprIsRP-36" value="&lt;font style=&quot;color: light-dark(rgb(121, 72, 124), rgb(216, 160, 220));&quot;&gt;return &lt;/font&gt;&lt;font style=&quot;color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237));&quot;&gt;formula&lt;/font&gt;" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" parent="1" target="dITTy7Lv1c6lgwprIsRP-7" edge="1" source="dITTy7Lv1c6lgwprIsRP-34">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="130" y="120" as="targetPoint" />
+            <mxPoint x="570" y="400" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="200" y="400" />
+              <mxPoint x="200" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ksi-yN1Deayi8fW5nLje-1" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="691" y="810" width="10" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Ksi-yN1Deayi8fW5nLje-2" value="callback" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=5;" parent="1" target="Ksi-yN1Deayi8fW5nLje-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="771" y="815" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ksi-yN1Deayi8fW5nLje-3" value="return" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=1;exitY=1;exitDx=0;exitDy=-5;" parent="1" source="Ksi-yN1Deayi8fW5nLje-1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="771" y="885" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Ksi-yN1Deayi8fW5nLje-4" value="FormulaContext" style="html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="690" y="670" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Ksi-yN1Deayi8fW5nLje-5" value="&lt;pre&gt;Expression&lt;/pre&gt;" style="html=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="690" y="710" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Ksi-yN1Deayi8fW5nLje-6" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="660" y="820" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="LGT3XzPmDcY3e8WzRARV-2" value="user&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="210" y="300" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LGT3XzPmDcY3e8WzRARV-3" value="&lt;font style=&quot;color: rgb(255, 255, 0);&quot;&gt;make choise&lt;/font&gt;" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="240" y="340" as="sourcePoint" />
+            <mxPoint x="320" y="340" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="LGT3XzPmDcY3e8WzRARV-8" value="&lt;pre&gt;&lt;code&gt;FormulaContext&lt;/code&gt;&lt;/pre&gt;" style="html=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="560" width="120" height="40" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

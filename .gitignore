@@ -1,0 +1,12 @@
+# Ігноруємо службові файли Visual Studio
+.vs/
+*.user
+*.obj
+*.exe
+*.bkp
+
+# Тимчасові файли збірки
+*.log
+*.tmp
+*.pch
+*.pdb

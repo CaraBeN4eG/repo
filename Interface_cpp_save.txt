@@ -1,0 +1,140 @@
+#include "Interface.h"	// Збірний вузол файлів
+#include "Expression.h"	// Мій файл з математичними операціями
+#include <conio.h>		// Для _getch() - відслідковування натискання клавіш
+#include <windows.h>
+#include <iostream>
+using namespace std;
+
+// Визначає чи ми отримали число/змінну/операцію
+Expression* parseInput(const string& input, string* content, ExpressionBuilder& builder) // розбирає/аналізує введене
+{
+	// Для числа
+	try 
+	{
+		size_t pos;							// вказує, де зупинилось зчитування числа і функція не бачить більше чисел
+		double value = stod(input, &pos);	// у змінну input запише число і pos відповідно
+		if (pos == input.length())			// порівнює кількість зчитаних знаків з довжиною того, що у нього вийшло
+			builder.pushOperand(new Constant(value));
+			return new Constant(value);
+	}
+	catch (...) { cout << "Error with Constant" << endl; }
+	// Для операції
+	for (int i = 0; i < content->size(); i++)
+		if (input == content[i])
+		{
+			switch (i) {
+			case 0: builder.pushOperator(new Sum());		return new Sum();		break;
+			case 1: builder.pushOperator(new Product());	return new Product();	break;
+			case 2: builder.pushOperator(new Power());		return new Power();		break;
+			default: cout << "Error with operations\n";
+			}
+		}
+	// Якщо це ім’я змінної (тільки літери)
+	for (char ch : input) {
+		if (!isalpha(ch)) {
+			throw runtime_error("Invalid input: " + input); // Якщо хоча б один символ — не літера
+		}
+	}
+	builder.pushOperand(new Variable(input));
+
+	return new Variable(input);
+}
+// Інтерфейс вводу значень у вузол
+ExpressionBuilder& Expression_interface(int* choise, string* content, ExpressionBuilder& builder)
+{
+	/*
+	1. Якщо це число -> повертаємо new Constant
+	2. Якщо це алфавітний рядок -> повертаємо new Variable
+	3. TODO: У майбутньому — додати рекурсивний парсинг складних виразів
+	*/
+	string leftStr, rightStr;
+	cout << content[*choise] << endl;
+	cout << "Enter the left: ";
+	cin >> leftStr;
+	cout << "Enter the right: ";
+	cin >> rightStr;
+
+	Expression* left = parseInput(leftStr, content, builder);
+	Expression* right = parseInput(rightStr, content, builder);
+
+	/*
+	ВПИСАТИ ЩОСЬ ТИПУ: ?
+	ExpressionBuilder* result = nullptr;
+	Для операцій:	result->pushOperator(left);
+	Для операндів:	result->pushOperand(left);
+	*/
+	Expression* result = nullptr;	// створили, та ще не визначили
+	switch (*choise) {
+	case 0: result = new Sum(left, right);		break;
+	case 1: result = new Product(left, right);	break;
+	case 2: result = new Power(left, right);	break;
+	default: cout << "Error with operations" << endl;			
+	}
+
+	builder.pushOperator(result);	// вставляємо у вектор заповнену операцію
+	return builder;
+	system("pause");
+}
+// Основний інтерфейс
+void Start_Panel(ExpressionBuilder& builder) // передаємо вектор виразів
+{
+	int numberOfExpression = 3;		// Скільки я маю готових функцій
+	string sides = "-----";			// Горизонтальні рамки
+	string sides_select = "=====";	// Горизинтальні виділені рамки
+	string content[3] =
+	{
+		"+",
+		"*",
+		"^"
+	};
+	int choise = 0;
+	while (true)
+	{
+		builder.toString();
+		cout << endl << endl;
+
+		string panel;
+		for (size_t y = 0; y < 3; y++) // висота іконки операції
+		{
+			for (size_t x = 0; x < numberOfExpression; x++)
+			{
+				/*
+				При проходженні через середній ряд:
+					+ написати | дію |
+					- написати горизонтальні рамки
+						+ якщо ми друкуємо виділене => виділяємо візуально	=====
+						- якщо ми не на виділеному => звичайні рамки		-----
+				*/
+				panel += (y == 1) ? ("| " + content[x] + " |") : ((x == choise) ? sides_select : sides);
+				//panel += (y == 1) ? content[x] : sides;
+				panel += "\t";
+			}
+			panel += "\n";
+		}
+		cout << panel;
+
+		int key = _getch();		// чекає натискання клавіші | не показує її на екрані | Повертає int - код натиснутої клавіші
+		if (key == 224)			// Стрілки повертаються як 2 символи: перший — 224 // не обробляє Enter
+		{
+			int arrow = _getch();
+			switch (arrow) 
+			{
+			case 75: (choise == 0) ? choise = numberOfExpression - 1 : choise--; break;	// ← Left arrow
+			case 77: (choise == numberOfExpression - 1) ? choise = 0 : choise++; break;	// → Right arrow
+				//	case 72: std::cout << "↑ Up arrow\n"; break;
+				//	case 80: std::cout << "↓ Down arrow\n"; break;
+			default: std::cout << "the wrong key: " << arrow << "\n"; system("pause");
+			}
+		}
+		else
+		{
+			switch (key)
+			{
+			case 13: Expression_interface(&choise, content, builder);			break;			// Enter
+			case 61: return;													break;
+			default: std::cout << "the wrong key: " << key << "\n"; system("pause");
+			}
+		}
+		system("cls");
+	}
+}
